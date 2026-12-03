@@ -10,7 +10,7 @@
     "test": "cargo test && wasm-pack test --node"
   },
   "devDependencies": {
-    "@babel/core": "^7.14.6",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.14.7",
     "@wasm-tool/wasm-pack-plugin": "^1.5.0",
     "babel-loader": "^8.2.2",
@@ -23,9 +23,9 @@
     "rimraf": "^3.0.2",
     "style-loader": "^3.0.0",
     "text-encoding": "^0.7.0",
-    "webpack": "^5.44.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.7.2",
-    "webpack-dev-server": "^3.11.2",
+    "webpack-dev-server": "^5.2.6",
     "webpack-shell-plugin-next": "^2.2.2"
   }
 }
